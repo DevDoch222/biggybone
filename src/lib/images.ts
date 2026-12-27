@@ -1,0 +1,53 @@
+/**
+ * Central registry of all imagery (Unsplash, free to use under the Unsplash License).
+ * Swap any id here and it updates everywhere.
+ */
+const u = (id: string) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=80`;
+
+export const img = {
+  heroDog: u("1561037404-61cd46aa615b"),
+  cozyBed: u("1560807707-8cc77767d783"),
+  sleepyCat: u("1519052537078-e6302a4968d4"),
+  dogsRunning: u("1548199973-03cce0bbc87b"),
+  groomingHands: u("1516734212186-a967f81ad0d7"),
+  dogWalker: u("1494947665470-20322015e3a8"),
+  puppyLookingUp: u("1586671267731-da2cf3ceeb80"),
+  catOnTable: u("1573865526739-10659fec78a5"),
+  goldenRetriever: u("1558788353-f76d92427f16"),
+  vetWithCat: u("1628009368231-7bb7cfcb0def"),
+  familyWithDog: u("1601758124510-52d02ddb7cbd"),
+  dogAndCat: u("1450778869180-41d0601e046e"),
+  husky: u("1605568427561-40dd23c2acea"),
+  beagle: u("1543466835-00a7907e9de1"),
+  retrieverTrail: u("1544568100-847a948585b9"),
+  frenchieHoodie: u("1583337130417-3346a1be7dee"),
+  frenchieYellow: u("1583512603805-3cc6b41f3edb"),
+  corgiPuppy: u("1537151608828-ea2b11777ee8"),
+  corgiWhite: u("1600077106724-946750eeaf3c"),
+  samoyed: u("1596492784531-6e6eb5ea9993"),
+  schnauzer: u("1625316708582-7c38734be31d"),
+  kittenPlay: u("1592194996308-7b43878e84a6"),
+  catGreenEyes: u("1574158622682-e40e69881006"),
+  catStairs: u("1495360010541-f48722b34f7d"),
+  catPeek: u("1514888286974-6c03e2ca1dba"),
+  dogBeach: u("1530281700549-e82e7bf110d6"),
+  fluffyRunning: u("1534361960057-19889db9621e"),
+  dogStreet: u("1477884213360-7e9d7dcc1e48"),
+  aussie: u("1587300003388-59208cc962cb"),
+  labrador: u("1592754862816-1a21a4ea2281"),
+  puppySunset: u("1576201836106-db1758fd1c97"),
+  goldenPuppy: u("1611003228941-98852ba62227"),
+  pugYellow: u("1517849845537-4d257902454a"),
+  dogTongue: u("1518717758536-85ae29035b6d"),
+  dogReading: u("1535930891776-0c2dfb7fda1a"),
+  yorkie: u("1546527868-ccb7ee7dfa6a"),
+  spanielGrass: u("1588943211346-0908a1fb0b01"),
+  chihuahua: u("1605639156481-244775d6f803"),
+  rottweiler: u("1567752881298-894bb81f9379"),
+  shihTzu: u("1608096299210-db7e38487075"),
+  hamster: u("1425082661705-1834bfd09dca"),
+  hamsterWhite: u("1584553421349-3557471bed79"),
+  rabbitLop: u("1452857297128-d9c29adba80b"),
+  rabbitWhite: u("1585110396000-c9ffd4e4b308"),
+};
